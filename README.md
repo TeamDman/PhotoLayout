@@ -16,4 +16,8 @@ cargo run --release --locked -- stitch --output-dir . --separator "+" first.jpg 
 
 Each desktop or CLI run creates a new numbered folder inside the chosen output directory, such as `1`, `2`, or `3`. A pair produces `first+second.jpg`. If another pair would use the same name, it gets a suffix such as `first+second_1.jpg`. A final unpaired file is reported and skipped.
 
+## Android
+
+An Android port (`ca.teamdman.photolayout`) lives in `android/`. It implements the same 1200 × 1800 pairing layout, portrait clockwise rotation, duplicate skipping, preview, numbered run folders, and byte-weighted progress/ETA, defaulting to `Pictures/PhotoLayout` or any folder chosen via Android's folder picker. See `android/README.md` for build and install instructions.
+
 The `Java` branch contains the original Swing app. The Rust port uses the Facet/Figue CLI pattern from `teamy-rust-cli` (`cf22fc8`) and CM's eframe and image stack.

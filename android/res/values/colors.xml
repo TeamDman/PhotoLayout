@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#FFFFFF</color>
+    <color name="surface_canvas">#F5F7F9</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="ink_primary">#0F223A</color>
+    <color name="ink_secondary">#4C5B6B</color>
+    <color name="accent_teal">#0E7478</color>
+</resources>
